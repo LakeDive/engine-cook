@@ -29,7 +29,8 @@ references/bar-and-noise.md      what counts as a win, presets, noise
 references/loop-and-critics.md   pipeline lanes, subagent roles, critic prompts, progress notes
 references/explore.md            where to look for ideas
 references/rules.md              honesty, correctness, git and shared-resource rules
-references/ship.md               gate, branch, PR text
+references/pr-ready.md           make the branch ready for an upstream review, rules from merged PRs
+references/ship.md               gate, approval, branch, PR text
 references/engines/<engine>.md   one per engine LakeDive supports (today trino.md)
 templates/                       files the agent copies into .engine-cook/ at the start of a run
 scripts/check.py                 the CI check (frontmatter, links between files)

@@ -6,7 +6,8 @@ Started: [YYYY-MM-DD HH:MM, timezone]
 Time: cap [8h] | floor [none]
 Bar: [CPU -10% geomean on targets, guards clean, 0 wrong results, confirmed on standard]
 Best so far: [cNN @ sha], confirmed by #[issue] ([preset]): [target change], guards [clean]
-Gate: approval asked [no] | approved [no] | PR [not opened]
+PR ready: branch [engine-cook/run/pr @ sha] on upstream [sha] | commits [n] | reviewer [BLOCKING: none / list] | re-confirmed by #[issue] [no]
+Gate: approval asked [no] for [sha] | approved [no] | PR [not opened]
 
 ## Decisions
 
@@ -40,5 +41,5 @@ In flight after this cycle: [list]
 While waiting: [research, tests, drafts done]
 Not checked: [what, and why]
 Progress note sent: [time]
-Stop check: bar [no] | guards [no] | critics [no] | approved [no] -> [continue / gate / stop at cap]
+Stop check: bar [no] | guards [no] | critics [no] | PR ready [no] | approved [no] -> [continue / ready the branch / gate / stop at cap]
 Next: [ ]

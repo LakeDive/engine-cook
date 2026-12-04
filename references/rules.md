@@ -20,7 +20,11 @@ Read before every push. Each rule protects either the honesty of the numbers or 
 - Follow the engine's code style, structure and naming. Small, focused diffs; no drive-by refactors.
 - No public SPI or API changes, no changed config defaults, no new dependencies unless the brief allows them.
 - New config properties or session properties only when the behavior must be switchable, documented like existing ones.
-- Commit messages in the engine's convention. For Trino: imperative subject, no prefix tags.
+- Commit messages in the engine's convention. For Trino: imperative subject of at most 50 characters, no prefix tags,
+  a short body that says why.
+- No AI attribution in commits or pull request text (no `Co-authored-by` or `Assisted-by` trailer for a model or
+  tool) unless the user asks for it.
+- Before the Gate, the branch meets `references/pr-ready.md`.
 
 ## Git and remotes
 
