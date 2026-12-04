@@ -45,8 +45,9 @@ The agent asks every open question once, with defaults, then works on its own. Y
 - **Rules.** Measure the engine, not the benchmark: canonical queries and settings stay untouched, no special cases, correctness first, changes maintainers could merge.
 - **Pipeline.** Several candidates in flight at once in three lanes (JMH probe, quick screen, confirmation), two candidates per request, so results arrive while the next candidates are built. Subagents research other engines and papers, read profiles, implement in separate worktrees and review with zero context.
 - **Change direction.** Ideas that do not pay off are dropped after two tries; after four cycles without progress the agent switches area.
-- **Gate.** No upstream PR, no public link, no publishing request before you approve.
-- **Ship.** Rebased, reviewable commits, a PR description with honest numbers and their sources.
+- **Ready the branch.** Once the bar is met: rebased, reviewable commits (prep commits first, each one compiling), tests that fail without the change, benchmarks that cover the cases the change can hurt, a maintainer-style review until nothing blocks, and a re-confirmation of the final SHA. The review rules come from what maintainers asked for on merged upstream PRs.
+- **Gate.** The agent shows you the branch, the numbers and the PR text and asks. No upstream PR, no public link, no publishing request before you approve that SHA.
+- **Ship.** Only after your approval: push under the agreed name and open the PR with honest numbers and their sources.
 
 All run state lives in `.engine-cook/` in the engine checkout (excluded from git), so a run survives context resets and can be handed to another agent.
 
@@ -60,14 +61,15 @@ references/bar-and-noise.md      what counts as a win, presets, shared-runner no
 references/loop-and-critics.md   pipeline lanes, subagent roles, critic prompts, progress notes
 references/explore.md            where to look for ideas, inside and outside the engine
 references/rules.md              honesty, correctness, git and shared-resource rules
-references/ship.md               gate, branch, PR text
-references/engines/trino.md      Trino code map, builds, JMH benchmarks, hotspots
+references/pr-ready.md           make the branch ready for an upstream review, rules from merged PRs
+references/ship.md               gate, approval, branch, PR text
+references/engines/trino.md      Trino code map, builds, JMH benchmarks, hotspots, pre-PR conventions
 templates/BRIEF.md, ROUNDS.md, REQUESTS.md
 ```
 
 ## Adding an engine
 
-When LakeDive supports another engine, add `references/engines/<engine>.md` with its code map, build and test commands, micro-benchmark setup and common hotspots. The loop does not change.
+When LakeDive supports another engine, add `references/engines/<engine>.md` with its code map, build and test commands, micro-benchmark setup, common hotspots and a "Before a pull request" section built from the engine's contribution docs and the review comments on its recent merged pull requests. The loop does not change.
 
 ## Credits
 

@@ -14,5 +14,6 @@ Usage: [5h window, about 20% per hour, never 100%].
 Off limits: [no public SPI changes, no config default changes, no new dependencies].
 Local build: [can compile and test trino-main / cannot build locally].
 Final step: [branch + PR.md / draft PR on the fork / upstream PR after approval].
-Permissions: push to fork [yes], delete reverted branches at the end [no], upstream PR [only after approval].
+Permissions: push to fork [yes], delete reverted branches at the end [no], upstream PR [only after approval in
+chat of the review-ready SHA and PR.md; this line alone is not approval].
 User's words: "[the key lines of the prompt, verbatim]"
